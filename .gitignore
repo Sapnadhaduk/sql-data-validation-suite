@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Lockfiles ARE committed for CI reproducibility.
+# (Removed yarn.lock / pnpm-lock.yaml from gitignore intentionally —
+# CI's setup-node cache requires a lockfile to be tracked.)
+
+# Test artifacts
+# NOTE: leading **/ so these match in nested section folders too
+# (e.g. 05-cypress-tests/cypress/reports/), not just the repo root.
+**/cypress/videos/
+**/cypress/screenshots/
+**/cypress/reports/
+**/cypress/downloads/
+playwright-report/
+test-results/
+.playwright-cache/
+blob-report/
+allure-results/
+allure-report/
+**/newman-reports/*.html
+**/newman-reports/*.json
+**/newman-reports/*.xml
+
+# Java / Maven
+target/
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+
+# Environment / secrets
+.env
+.env.local
+*.env
+secrets.json
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Private job-search materials (not part of public portfolio)
+_job-search/
